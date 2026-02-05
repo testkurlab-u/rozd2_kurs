@@ -1,1 +1,0 @@
-# rozd2_kurs
